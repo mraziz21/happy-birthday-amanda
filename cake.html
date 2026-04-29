@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Amanda's Birthday Cake</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="cake-page">
+  <div class="bg-glow"></div>
+  <div class="petals" id="petals"></div>
+
+  <main class="page">
+    <section class="birthday-panel cake-panel" aria-labelledby="cakeTitle">
+      <p class="tag">Make a Wish</p>
+      <h1 id="cakeTitle">Birthday Cake</h1>
+      <p class="subtitle">The cake is ready for Amanda's wish.</p>
+      <div class="cake-stage">
+        <div class="cake-wrap">
+          <img src="assets/cake.svg" alt="Birthday cake illustration" class="cake-svg" />
+          <div id="candles" class="candles" aria-hidden="true">
+            <span class="candle"><span class="flame"></span></span>
+            <span class="candle"><span class="flame"></span></span>
+            <span class="candle"><span class="flame"></span></span>
+          </div>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="lightCandleBtn" class="btn-primary">
+          <span>Light the Candle</span>
+          <span class="btn-icon" aria-hidden="true">🕯️</span>
+        </button>
+        <a class="btn-secondary" href="wishes.html">Back</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="floatingLayer" class="floating-layer" aria-hidden="true"></div>
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>

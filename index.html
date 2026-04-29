@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Happy Birthday Amanda</title>
+  <link rel="icon" type="image/png" href="assets/birthday-cake.png" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="landing-page">
+  <div class="bg-glow"></div>
+  <div class="petals" id="petals"></div>
+  <audio id="birthdayMusic" src="assets/twisterium-happy-birthday-482411.mp3" preload="auto" autoplay loop></audio>
+
+  <main class="page">
+    <section class="birthday-panel hero-panel page-view active" data-page="home" aria-labelledby="pageTitle">
+      <div class="icon-strip" aria-hidden="true">
+        <img src="assets/birthday-cake.png" alt="" class="cake-logo" />
+      </div>
+      <p class="tag">A Birthday Surprise</p>
+      <h1 id="pageTitle">Happy Birthday Amanda</h1>
+      <p class="subtitle">Today is wrapped in wishes, sweetness, and a little sparkle made just for you.</p>
+      <div class="actions">
+        <a class="btn-primary page-link" href="#wishes" data-target-page="wishes">
+          Next Page
+          <span class="btn-icon" aria-hidden="true">➡️</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="birthday-panel page-view" data-page="wishes" aria-labelledby="wishesTitle">
+      <div class="icon-strip" aria-hidden="true">
+        <img src="assets/birthday-cake.png" alt="" class="cake-logo" />
+      </div>
+      <p class="tag">For Amanda</p>
+      <h1 id="wishesTitle">Birthday Wishes</h1>
+      <div class="wishes">
+        <p class="wish-line">May your day begin gently and end with the happiest kind of tired smile.</p>
+        <p class="wish-line">May every little surprise today remind you how loved you are.</p>
+        <p class="wish-line">May this year bring brave dreams, calm mornings, and beautiful chances.</p>
+        <p class="wish-line">May your laugh show up often and your worries feel lighter than before.</p>
+        <p class="wish-line">May good people find you, good news follow you, and good memories stay with you.</p>
+        <p class="wish-line">May your heart feel celebrated in all the quiet and loud ways it deserves.</p>
+        <p class="wish-line">May you keep becoming more yourself, more joyful, and more deeply at peace.</p>
+        <p class="wish-line">Happy birthday, Amanda. You are cherished more than words can neatly hold.</p>
+      </div>
+      <div class="actions">
+        <button id="showWishBtn" class="btn-primary">
+          <span>Show Wish</span>
+          <span class="btn-icon" aria-hidden="true">💌</span>
+        </button>
+        <a class="btn-secondary page-link" href="#home" data-target-page="home">Back</a>
+        <a class="btn-primary page-link" href="#cake" data-target-page="cake">
+          Next Page
+          <span class="btn-icon" aria-hidden="true">➡️</span>
+        </a>
+      </div>
+    </section>
+
+    <section class="birthday-panel cake-panel page-view" data-page="cake" aria-labelledby="cakeTitle">
+      <p class="tag">Make a Wish</p>
+      <h1 id="cakeTitle">Birthday Cake</h1>
+      <p class="subtitle">The cake is ready for Amanda's wish.</p>
+      <div class="cake-stage">
+        <div class="cake-wrap">
+          <img src="assets/birthday-cake.png" alt="Birthday cake illustration" class="cake-svg" />
+          <div id="candles" class="candles" aria-hidden="true">
+            <span class="candle"><span class="flame"></span></span>
+          </div>
+        </div>
+      </div>
+      <div class="actions">
+        <button id="lightCandleBtn" class="btn-primary">
+          <span>Light the Candle</span>
+          <span class="btn-icon" aria-hidden="true">🕯️</span>
+        </button>
+        <a class="btn-secondary page-link" href="#wishes" data-target-page="wishes">Back</a>
+      </div>
+    </section>
+  </main>
+
+  <div id="floatingLayer" class="floating-layer" aria-hidden="true"></div>
+  <div id="confettiLayer" class="confetti-layer" aria-hidden="true"></div>
+  <script src="script.js"></script>
+</body>
+</html>
